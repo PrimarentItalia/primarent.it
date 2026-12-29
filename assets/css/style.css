@@ -120,3 +120,9 @@
  .about-final-actions{margin-top:26px}
  .about-final-actions .btn{width:100%}
 }
+
+/* Rifiniture pagina Chi siamo */
+.nav-links a[aria-current="page"]{color:var(--orange)}
+.about-visual-road{z-index:0;pointer-events:none;opacity:.55}
+.about-visual-main h2,.about-visual-kicker,.about-visual-steps{position:relative;z-index:1}
+.about-visual-steps{z-index:2}
