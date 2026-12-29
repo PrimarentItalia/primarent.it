@@ -126,3 +126,23 @@
 .about-visual-road{z-index:0;pointer-events:none;opacity:.55}
 .about-visual-main h2,.about-visual-kicker,.about-visual-steps{position:relative;z-index:1}
 .about-visual-steps{z-index:2}
+
+
+/* Offerte – cards fotografiche */
+.offer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:34px 0 42px}
+.offer-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;padding:0;border:1px solid #e3eaf1;border-radius:20px;background:#fff;box-shadow:0 12px 32px #071b3509;transition:transform .22s,box-shadow .22s}
+.offer-card:hover{transform:translateY(-5px);box-shadow:0 22px 48px #071b3518}
+.offer-image{height:218px;display:flex;align-items:center;justify-content:center;padding:17px 22px;background:linear-gradient(145deg,#f7f9fb,#edf2f6);border-bottom:1px solid #e8edf2}
+.offer-image img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.offer-content{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:22px 23px 24px}
+.offer-kicker{margin:0 0 6px;color:var(--orange);font-size:.68rem;font-weight:900;letter-spacing:.13em;text-transform:uppercase}
+.offer-card h2{min-height:2.55em;margin:0 0 12px;color:var(--navy);font-size:1.28rem;line-height:1.25;letter-spacing:-.03em}
+.offer-price{color:var(--navy);font-size:2.2rem;font-weight:950;line-height:1;letter-spacing:-.06em}
+.offer-price small{display:inline-block;margin-left:7px;color:var(--muted);font-size:.82rem;font-weight:700;letter-spacing:0}
+.offer-price small span{color:var(--ink);font-weight:850}
+.offer-tags{display:flex;flex-wrap:wrap;gap:7px;margin:17px 0 20px}
+.offer-tags span{padding:6px 9px;border:1px solid #e5ebf1;border-radius:30px;background:#f8fafc;color:#56677a;font-size:.68rem;font-weight:800}
+.offer-cta{width:100%;justify-content:space-between;margin-top:auto;padding:12px 16px}
+.offer-conditions{max-width:950px;margin-top:8px;line-height:1.65}
+@media(max-width:900px){.offer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media(max-width:600px){.offer-grid{grid-template-columns:1fr;gap:17px;margin-top:25px}.offer-image{height:215px}.offer-content{padding:20px}.offer-card h2{min-height:0}.offer-conditions{font-size:.8rem}}
