@@ -1,4 +1,4 @@
-// Menu mobile: un solo gestore delegato per apertura, chiusura e click esterno.
+// Menu mobile: un solo gestore delegato, uguale su tutte le pagine.
 (function(){
   if(document.documentElement.dataset.primarentMenuBound==='true')return;
   document.documentElement.dataset.primarentMenuBound='true';
@@ -18,8 +18,6 @@
     const nav=getNav();
     const toggle=target.closest('.menu-toggle');
 
-    // Il click sull'hamburger viene gestito qui e non può essere interpretato
-    // anche come click esterno nello stesso evento.
     if(toggle && nav){
       e.preventDefault();
       const open=!nav.classList.contains('open');
@@ -30,14 +28,10 @@
     }
 
     if(!nav || !nav.classList.contains('open'))return;
-
-    // Selezione di una voce: chiude il pannello prima della navigazione.
     if(nav.contains(target)){
       if(target.closest('a'))closeMenu();
       return;
     }
-
-    // Tap/click al di fuori del pannello: chiude solo il pannello.
     closeMenu();
   });
 
