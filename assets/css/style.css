@@ -222,3 +222,9 @@
 
 .hero-quiz-highlights{display:flex;flex-wrap:wrap;gap:8px;margin:17px 0 21px}
 .hero-quiz-highlights span{padding:7px 10px;border:1px solid #e6edf3;border-radius:30px;background:#f8fafc;color:#516276;font-size:.72rem;font-weight:800}
+
+/* Chi siamo: compatta la tavola visual solo su desktop */
+@media(min-width:901px){
+  .about-visual{min-height:370px}
+  .about-visual-main{min-height:290px}
+}
