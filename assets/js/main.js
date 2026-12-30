@@ -69,14 +69,16 @@
 
 /* Selettore IVA globale: privato mostra il lordo, Partita IVA il netto. */
 (function(){
- const nav=document.querySelector('.nav-links');
+ const navLinks=document.querySelector('.nav-links');
+ const nav=navLinks?.closest('.nav');
  if(!nav||nav.querySelector('.vat-switch'))return;
  const control=document.createElement('div');
  control.className='vat-switch';
  control.setAttribute('role','group');
  control.setAttribute('aria-label','Visualizzazione dei canoni');
  control.innerHTML='<button type="button" data-vat-mode="private" aria-pressed="false"><strong>Privato</strong><small>IVA inclusa</small></button><button type="button" data-vat-mode="business" aria-pressed="false"><strong>Partita IVA</strong><small>IVA esclusa</small></button>';
- nav.appendChild(control);
+ const menuToggle=nav.querySelector('.menu-toggle');
+ if(menuToggle)menuToggle.insertAdjacentElement('afterend',control);else nav.insertBefore(control,navLinks);
  const money=n=>Number(n).toLocaleString('it-IT',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
  const update=mode=>{
   const selected=mode==='business'?'business':'private';
