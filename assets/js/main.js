@@ -39,3 +39,30 @@
   window.addEventListener('pageshow',closeMenu);
 })();
 (function(){const key='primarent-cookie-consent';if(document.querySelector('.cookie-banner')||localStorage.getItem(key))return;const b=document.createElement('aside');b.className='cookie-banner';b.setAttribute('aria-label','Preferenze cookie');b.innerHTML='<p><strong>La tua privacy conta.</strong> Questo sito utilizza cookie tecnici necessari. Eventuali cookie non essenziali saranno attivati solo dopo il consenso. <a href="cookie-policy.html"><u>Cookie Policy</u></a> · <a href="https://www.primarent.it/privacy-policy"><u>Privacy</u></a></p><div class="cookie-actions"><button class="accept" data-choice="all">Accetta</button><button data-choice="necessary">Solo necessari</button></div>';document.body.appendChild(b);b.querySelectorAll('button').forEach(x=>x.addEventListener('click',()=>{localStorage.setItem(key,x.dataset.choice);b.remove()}));})();
+/* Four-step lead quiz and shared mobile CTA */
+(function(){
+ document.querySelectorAll('[data-lead-quiz]').forEach(form=>{
+  if(form.dataset.quizBound==='true')return;form.dataset.quizBound='true';
+  const steps=[...form.querySelectorAll('[data-quiz-step]')],card=form.closest('.quote-card'),progress=card?.querySelector('[data-quiz-progress]'),counter=card?.querySelector('[data-quiz-counter]');let current=0;
+  const val=n=>String(new FormData(form).get(n)||'').trim();
+  const summary=()=>{const values={cliente:val('cliente'),budget:val('budget'),km:val('km'),auto:val('auto'),modello:val('modello')||'Non indicato',nome:val('nome'),telefono:val('telefono')};Object.entries(values).forEach(([k,v])=>{const el=form.querySelector('[data-quiz-summary="'+k+'"]');if(el)el.textContent=v||'—';});};
+  const show=n=>{current=Math.max(0,Math.min(steps.length-1,n));steps.forEach((s,i)=>s.hidden=i!==current);if(progress)progress.style.width=((current+1)/steps.length*100)+'%';if(counter)counter.textContent='Step '+(current+1)+' di '+steps.length;if(current===steps.length-1)summary();};
+  const valid=()=>{for(const el of steps[current].querySelectorAll('[required]'))if(!el.checkValidity()){el.reportValidity();return false;}return true;};
+  form.addEventListener('click',e=>{const t=e.target;if(!(t instanceof Element))return;if(t.closest('[data-quiz-next]')){if(valid())show(current+1);}else if(t.closest('[data-quiz-back]'))show(current-1);});
+  form.addEventListener('input',()=>{if(current===steps.length-1)summary();});
+  form.addEventListener('change',()=>{if(current===steps.length-1)summary();});
+  form.addEventListener('submit',e=>{
+   e.preventDefault();
+   for(let i=0;i<steps.length-1;i++){const bad=[...steps[i].querySelectorAll('[required]')].find(el=>!el.checkValidity());if(bad){show(i);bad.reportValidity();return;}}
+   const d=new FormData(form),car=[d.get('auto'),d.get('modello')].filter(Boolean).join(' · ');
+   const msg=['Nuova richiesta preventivo Primarent','Tipologia: '+(d.get('cliente')||''),'Budget mensile: '+(d.get('budget')||''),'Chilometri annui: '+(d.get('km')||''),'Auto desiderata: '+(car||'Da definire'),'Nome: '+(d.get('nome')||''),'Telefono: '+(d.get('telefono')||''),'Richiesta dal sito Primarent.it'].join('\n');
+   window.open('https://wa.me/393472486486?text='+encodeURIComponent(msg),'_blank','noopener,noreferrer');
+  });
+  show(0);
+ });
+})();
+(function(){
+ if(!document.body||document.querySelector('.mobile-sticky-cta'))return;
+ const a=document.createElement('a');a.className='mobile-sticky-cta';a.href=document.getElementById('quiz-preventivo')?'#quiz-preventivo':'calcolatore.html#quiz-preventivo';a.setAttribute('aria-label','Inizia il preventivo gratuito');a.append('Preventivo gratuito');
+ const s=document.createElement('span');s.setAttribute('aria-hidden','true');s.textContent='↗';a.appendChild(s);document.body.appendChild(a);
+})();
