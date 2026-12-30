@@ -16,17 +16,59 @@
 <a href="index.html">Home</a><a href="offerte.html">Offerte</a><a href="catalogo.html">Catalogo</a><a href="calcolatore.html">Calcolatore</a><a href="chi-siamo.html">Chi siamo</a><a href="contatti.html">Contatti</a><a class="btn btn-orange" href="calcolatore.html">Trova la tua auto ↗</a>
 </nav></div></header>
 <main>
-<section class="hero"><div class="wrap hero-grid"><div>
+<section class="hero hero-home"><div class="wrap hero-grid hero-home-grid">
+<div class="hero-home-copy">
 <p class="eyebrow">Noleggio a lungo termine · tutta Italia</p>
-<h1>La tua prossima auto.<br><em>Senza pensieri.</em></h1>
-<p class="hero-lead">Soluzioni di noleggio a lungo termine per privati, professionisti e aziende. Scegli l'auto, raccontaci cosa ti serve: ti aiutiamo a trovare la proposta giusta.</p>
-<div class="actions"><a class="btn btn-orange" href="#quiz-preventivo">Preventivo gratuito ↗</a><a class="btn btn-ghost" href="catalogo.html">Esplora il catalogo</a></div>
-<div class="hero-points"><span>Privati e Partite IVA</span><span>Consegna in tutta Italia</span><span>Supporto dedicato</span></div>
-</div><aside class="hero-panel"><p class="eyebrow">Preventivo gratuito</p><h2>Trova la formula più adatta a te.</h2><p>In quattro passaggi raccogliamo le informazioni utili per valutare la tua richiesta di noleggio.</p>
-<div class="hero-quiz-highlights"><span>Privato o Partita IVA</span><span>Budget mensile</span><span>Km e auto desiderata</span><span>Contatto diretto</span></div>
-<a class="btn btn-orange btn-full" href="#quiz-preventivo">Avvia il quiz gratuito ↗</a>
-<small>Nessun ordine o pagamento online. La richiesta è gratuita e senza impegno.</small></aside>
+<h1>Guida l’auto che desideri.<br><em>Al resto pensiamo noi.</em></h1>
+<p class="hero-lead">Noleggio a lungo termine per privati e aziende, con soluzioni personalizzate e consegna in tutta Italia.</p>
+<div class="actions"><a class="btn btn-orange" href="offerte.html">Scopri le offerte ↗</a><a class="btn btn-ghost" href="#quiz-preventivo">Richiedi un preventivo</a></div>
+<div class="hero-points"><span>Privati e Partite IVA</span><span>Soluzioni personalizzate</span><span>Consulente dedicato</span></div>
+</div>
+<div class="hero-vehicle" aria-label="Auto del mese: Alfa Romeo Junior">
+<div class="hero-vehicle-tag"><span>✦</span> AUTO DEL MESE</div>
+<img src="https://cdn.zyrosite.com/cdn-ecommerce/store_01KPZRWWYPC7GDM4QQPRT2MRH5/assets/755b5231-b77c-455f-9078-4fe4332e4908.png" alt="Alfa Romeo Junior" loading="eager" decoding="async">
+<div class="hero-vehicle-caption"><div><small>In evidenza</small><strong>Alfa Romeo Junior</strong></div><div class="hero-vehicle-price" data-vat-net="389"><span data-vat-value>474,58 €</span><small>/mese · <b data-vat-label>IVA inclusa</b></small></div></div>
+</div>
 </div></section>
+<section class="home-quick-search" aria-label="Trova la tua auto">
+<div class="wrap home-quick-search-inner">
+<div><p class="eyebrow">Trova la tua auto</p><h2>Parti dal budget, al modello pensiamo insieme.</h2></div>
+<form id="homeQuickSearch" class="home-quick-form" action="catalogo.html" method="get">
+<label>Budget mensile massimo<select name="budget"><option value="">Qualsiasi budget</option><option value="300">300 €</option><option value="350">350 €</option><option value="400">400 €</option><option value="450">450 €</option><option value="500" selected>500 €</option><option value="600">600 €</option><option value="700">700 €</option></select></label>
+<label>Categoria<select name="category"><option value="">Tutte le categorie</option><option value="SUV e crossover">SUV e crossover</option><option value="Berlina e compatta">Berlina e compatta</option><option value="Station wagon">Station wagon</option><option value="City car">City car</option><option value="Moto e scooter">Moto e scooter</option><option value="Microcar">Microcar</option></select></label>
+<button class="btn btn-orange" type="submit">Mostra le auto ↗</button>
+</form>
+</div></section>
+<section class="section quote-section" id="quiz-preventivo"><div class="wrap quote-layout">
+<div class="quote-intro"><p class="eyebrow">Preventivo gratuito · senza impegno</p><h2>La tua prossima auto parte da qui.</h2><p>Rispondi a poche domande: prepariamo la tua richiesta e ti ricontattiamo per verificare le soluzioni disponibili.</p>
+<div class="quote-points"><span><b>01</b> Ci racconti cosa cerchi</span><span><b>02</b> Verifichiamo le possibilità</span><span><b>03</b> Ti accompagniamo nella richiesta</span></div>
+<p class="quote-small-note">Nessun pagamento online. La richiesta non comporta alcun obbligo di sottoscrizione.</p></div>
+<div class="quote-card"><div class="quiz-topline"><div><span class="quiz-label">La tua richiesta</span><strong>In 4 semplici passaggi</strong></div><span class="quiz-counter" data-quiz-counter>Step 1 di 4</span></div><div class="quiz-progress"><span data-quiz-progress></span></div>
+<form class="lead-quiz" data-lead-quiz novalidate>
+<section class="quiz-step" data-quiz-step="0"><p class="quiz-step-number">PASSAGGIO 1 / 4</p><h3>Partiamo dal tuo profilo.</h3>
+<fieldset class="quiz-fieldset"><legend>Per chi stai cercando l'auto?</legend><div class="quiz-choice-grid">
+<label class="quiz-choice"><input type="radio" name="cliente" value="Privato" checked><span class="quiz-choice-content"><strong>Privato</strong><small>Per uso personale o familiare</small></span></label>
+<label class="quiz-choice"><input type="radio" name="cliente" value="Partita IVA"><span class="quiz-choice-content"><strong>Partita IVA</strong><small>Professionista o attività</small></span></label></div></fieldset>
+<label class="quiz-field">Qual è il tuo budget mensile?<select name="budget" required><option value="">Seleziona una fascia</option><option>Fino a 300 €</option><option>300–400 €</option><option>400–500 €</option><option>500–600 €</option><option>Oltre 600 €</option></select></label>
+<div class="quiz-actions"><span class="quiz-assurance">Ti bastano circa 60 secondi</span><button class="btn btn-orange" type="button" data-quiz-next>Continua →</button></div></section>
+<section class="quiz-step" data-quiz-step="1" hidden><p class="quiz-step-number">PASSAGGIO 2 / 4</p><h3>Come userai la tua prossima auto?</h3>
+<label class="quiz-field">Quanti chilometri percorri in un anno?<select name="km" required><option value="">Seleziona i chilometri</option><option>10.000 km/anno</option><option>15.000 km/anno</option><option>20.000 km/anno</option><option>25.000 km/anno</option><option>30.000 km/anno</option><option>Oltre 30.000 km/anno</option></select></label>
+<label class="quiz-field">Che tipo di auto desideri?<select name="auto" required><option value="">Seleziona una tipologia</option><option>Non ho ancora scelto</option><option>City car</option><option>Compatta / berlina</option><option>Crossover</option><option>SUV</option><option>Premium</option><option>Veicolo commerciale</option></select></label>
+<label class="quiz-field">Hai già un modello in mente? <span class="quiz-optional">Facoltativo</span><input name="modello" type="text" placeholder="Es. Renault Clio, MG ZS, Toyota C-HR"></label>
+<div class="quiz-actions"><button class="btn btn-quiet" type="button" data-quiz-back>← Indietro</button><button class="btn btn-orange" type="button" data-quiz-next>Continua →</button></div></section>
+<section class="quiz-step" data-quiz-step="2" hidden><p class="quiz-step-number">PASSAGGIO 3 / 4</p><h3>Come possiamo ricontattarti?</h3><p class="quiz-muted">Un consulente Primarent potrà approfondire la richiesta e verificare le soluzioni disponibili.</p>
+<label class="quiz-field">Nome e cognome<input name="nome" type="text" autocomplete="name" placeholder="Il tuo nome" required></label>
+<label class="quiz-field">Numero di telefono<input name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="Il tuo numero" pattern="[0-9+() .-]{8,}" required></label>
+<label class="quiz-privacy"><input name="privacy" type="checkbox" value="Confermata" required><span>Ho letto l'<a href="https://www.primarent.it/privacy-policy" target="_blank" rel="noopener">informativa privacy</a> e chiedo di essere ricontattato per questa richiesta.</span></label>
+<div class="quiz-actions"><button class="btn btn-quiet" type="button" data-quiz-back>← Indietro</button><button class="btn btn-orange" type="button" data-quiz-next>Vedi riepilogo →</button></div></section>
+<section class="quiz-step" data-quiz-step="3" hidden><p class="quiz-step-number">PASSAGGIO 4 / 4</p><h3>Controlla la tua richiesta.</h3><p class="quiz-muted">Verifica i dati prima di aprire WhatsApp.</p>
+<div class="quiz-summary">
+<div><span>Tipologia</span><strong data-quiz-summary="cliente">—</strong></div><div><span>Budget mensile</span><strong data-quiz-summary="budget">—</strong></div>
+<div><span>Chilometri annui</span><strong data-quiz-summary="km">—</strong></div><div><span>Auto desiderata</span><strong data-quiz-summary="auto">—</strong></div>
+<div><span>Modello indicato</span><strong data-quiz-summary="modello">—</strong></div><div><span>Nome</span><strong data-quiz-summary="nome">—</strong></div><div><span>Telefono</span><strong data-quiz-summary="telefono">—</strong></div></div>
+<div class="quiz-actions"><button class="btn btn-quiet" type="button" data-quiz-back>← Modifica</button><button class="btn btn-orange quiz-submit" type="submit">Invia richiesta su WhatsApp ↗</button></div>
+<p class="quiz-disclaimer">Si aprirà WhatsApp con il messaggio già compilato. Per completare l'invio, premi “Invia” nella chat.</p></section>
+</form></div></div></section>
 <section class="home-offers-strip" aria-label="Offerte in evidenza">
   <div class="wrap">
     <div class="home-offers-heading">
@@ -97,47 +139,29 @@
     </div>
   </div>
 </section>
-<section class="section quote-section" id="quiz-preventivo"><div class="wrap quote-layout">
-<div class="quote-intro"><p class="eyebrow">Preventivo gratuito · senza impegno</p><h2>La tua prossima auto parte da qui.</h2><p>Rispondi a poche domande: prepariamo la tua richiesta e ti ricontattiamo per verificare le soluzioni disponibili.</p>
-<div class="quote-points"><span><b>01</b> Ci racconti cosa cerchi</span><span><b>02</b> Verifichiamo le possibilità</span><span><b>03</b> Ti accompagniamo nella richiesta</span></div>
-<p class="quote-small-note">Nessun pagamento online. La richiesta non comporta alcun obbligo di sottoscrizione.</p></div>
-<div class="quote-card"><div class="quiz-topline"><div><span class="quiz-label">La tua richiesta</span><strong>In 4 semplici passaggi</strong></div><span class="quiz-counter" data-quiz-counter>Step 1 di 4</span></div><div class="quiz-progress"><span data-quiz-progress></span></div>
-<form class="lead-quiz" data-lead-quiz novalidate>
-<section class="quiz-step" data-quiz-step="0"><p class="quiz-step-number">PASSAGGIO 1 / 4</p><h3>Partiamo dal tuo profilo.</h3>
-<fieldset class="quiz-fieldset"><legend>Per chi stai cercando l'auto?</legend><div class="quiz-choice-grid">
-<label class="quiz-choice"><input type="radio" name="cliente" value="Privato" checked><span class="quiz-choice-content"><strong>Privato</strong><small>Per uso personale o familiare</small></span></label>
-<label class="quiz-choice"><input type="radio" name="cliente" value="Partita IVA"><span class="quiz-choice-content"><strong>Partita IVA</strong><small>Professionista o attività</small></span></label></div></fieldset>
-<label class="quiz-field">Qual è il tuo budget mensile?<select name="budget" required><option value="">Seleziona una fascia</option><option>Fino a 300 €</option><option>300–400 €</option><option>400–500 €</option><option>500–600 €</option><option>Oltre 600 €</option></select></label>
-<div class="quiz-actions"><span class="quiz-assurance">Ti bastano circa 60 secondi</span><button class="btn btn-orange" type="button" data-quiz-next>Continua →</button></div></section>
-<section class="quiz-step" data-quiz-step="1" hidden><p class="quiz-step-number">PASSAGGIO 2 / 4</p><h3>Come userai la tua prossima auto?</h3>
-<label class="quiz-field">Quanti chilometri percorri in un anno?<select name="km" required><option value="">Seleziona i chilometri</option><option>10.000 km/anno</option><option>15.000 km/anno</option><option>20.000 km/anno</option><option>25.000 km/anno</option><option>30.000 km/anno</option><option>Oltre 30.000 km/anno</option></select></label>
-<label class="quiz-field">Che tipo di auto desideri?<select name="auto" required><option value="">Seleziona una tipologia</option><option>Non ho ancora scelto</option><option>City car</option><option>Compatta / berlina</option><option>Crossover</option><option>SUV</option><option>Premium</option><option>Veicolo commerciale</option></select></label>
-<label class="quiz-field">Hai già un modello in mente? <span class="quiz-optional">Facoltativo</span><input name="modello" type="text" placeholder="Es. Renault Clio, MG ZS, Toyota C-HR"></label>
-<div class="quiz-actions"><button class="btn btn-quiet" type="button" data-quiz-back>← Indietro</button><button class="btn btn-orange" type="button" data-quiz-next>Continua →</button></div></section>
-<section class="quiz-step" data-quiz-step="2" hidden><p class="quiz-step-number">PASSAGGIO 3 / 4</p><h3>Come possiamo ricontattarti?</h3><p class="quiz-muted">Un consulente Primarent potrà approfondire la richiesta e verificare le soluzioni disponibili.</p>
-<label class="quiz-field">Nome e cognome<input name="nome" type="text" autocomplete="name" placeholder="Il tuo nome" required></label>
-<label class="quiz-field">Numero di telefono<input name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="Il tuo numero" pattern="[0-9+() .-]{8,}" required></label>
-<label class="quiz-privacy"><input name="privacy" type="checkbox" value="Confermata" required><span>Ho letto l'<a href="https://www.primarent.it/privacy-policy" target="_blank" rel="noopener">informativa privacy</a> e chiedo di essere ricontattato per questa richiesta.</span></label>
-<div class="quiz-actions"><button class="btn btn-quiet" type="button" data-quiz-back>← Indietro</button><button class="btn btn-orange" type="button" data-quiz-next>Vedi riepilogo →</button></div></section>
-<section class="quiz-step" data-quiz-step="3" hidden><p class="quiz-step-number">PASSAGGIO 4 / 4</p><h3>Controlla la tua richiesta.</h3><p class="quiz-muted">Verifica i dati prima di aprire WhatsApp.</p>
-<div class="quiz-summary">
-<div><span>Tipologia</span><strong data-quiz-summary="cliente">—</strong></div><div><span>Budget mensile</span><strong data-quiz-summary="budget">—</strong></div>
-<div><span>Chilometri annui</span><strong data-quiz-summary="km">—</strong></div><div><span>Auto desiderata</span><strong data-quiz-summary="auto">—</strong></div>
-<div><span>Modello indicato</span><strong data-quiz-summary="modello">—</strong></div><div><span>Nome</span><strong data-quiz-summary="nome">—</strong></div><div><span>Telefono</span><strong data-quiz-summary="telefono">—</strong></div></div>
-<div class="quiz-actions"><button class="btn btn-quiet" type="button" data-quiz-back>← Modifica</button><button class="btn btn-orange quiz-submit" type="submit">Invia richiesta su WhatsApp ↗</button></div>
-<p class="quiz-disclaimer">Si aprirà WhatsApp con il messaggio già compilato. Per completare l'invio, premi “Invia” nella chat.</p></section>
-</form></div></div></section>
-<section class="trust-strip"><div class="wrap trust-items"><span>Noleggio auto a lungo termine</span><span>Per privati e aziende</span><span>Assistenza dedicata</span><span>Richieste in tutta Italia</span></div></section>
-<section class="section"><div class="wrap"><div class="section-head"><p class="eyebrow">Scopri Primarent</p><h2>La mobilità, più semplice.</h2><p>Un punto di partenza unico per confrontare le proposte e trovare una soluzione in linea con le tue necessità.</p></div>
-<div class="tiles"><a class="tile" href="offerte.html"><span class="tile-icon">✦</span><h3>Offerte in evidenza</h3><p>Scopri le proposte selezionate e richiedi maggiori informazioni.</p><b>Guarda le offerte →</b></a>
-<a class="tile" href="catalogo.html"><span class="tile-icon">▣</span><h3>Catalogo auto</h3><p>Esplora i modelli e individua la categoria più adatta a te.</p><b>Apri il catalogo →</b></a>
-<a class="tile" href="calcolatore.html"><span class="tile-icon">⌁</span><h3>Calcolatore</h3><p>Indicaci budget e necessità per avviare una richiesta personalizzata.</p><b>Calcola la proposta →</b></a></div></div></section>
+<section class="home-included section">
+<div class="wrap">
+<div class="section-head"><p class="eyebrow">Cosa comprende il noleggio</p><h2>Più servizi, un solo canone mensile.</h2><p>Le coperture e i servizi inclusi dipendono dalla formula scelta e sono sempre specificati nella proposta contrattuale.</p></div>
+<div class="included-grid">
+<article><span>01</span><h3>RCA</h3><p>Copertura assicurativa con franchigia indicativa di 250 €.</p></article>
+<article><span>02</span><h3>Furto</h3><p>Copertura con scoperto indicativo del 10%.</p></article>
+<article><span>03</span><h3>Kasko</h3><p>Copertura con franchigia indicativa di 1.000 €.</p></article>
+<article><span>04</span><h3>Manutenzione</h3><p>Interventi ordinari e straordinari secondo contratto.</p></article>
+<article><span>05</span><h3>Assistenza 24/7</h3><p>Assistenza stradale in Italia e in Europa.</p></article>
+</div>
+<p class="included-note">Restano generalmente a carico del cliente bollo, carburante e pneumatici. Consulta sempre le condizioni della singola offerta.</p>
+</div></section>
+
+
+
 <section class="section section-pale"><div class="wrap split"><div><p class="eyebrow">Come funziona</p><h2>Tre passaggi, con un referente al tuo fianco.</h2><p>Dalla prima richiesta fino alla consegna dell’auto, ti aiutiamo a capire cosa serve e quali sono i passaggi da completare.</p><a class="btn btn-orange" href="#quiz-preventivo">Inizia il preventivo ↗</a></div>
 <div class="steps"><article><b>01</b><div><h3>Richiesta</h3><p>Compili il quiz con profilo, budget, chilometri e auto desiderata.</p></div></article><article><b>02</b><div><h3>Verifica e approvazione</h3><p>Raccogliamo i documenti e la società fornitrice valuta il profilo.</p></div></article><article><b>03</b><div><h3>Ordine e consegna</h3><p>Con l’approvazione si procede con l’ordine e si organizza la consegna.</p></div></article></div></div></section>
-<section class="section trust-section"><div class="wrap trust-layout"><div class="trust-intro"><p class="eyebrow">Un riferimento concreto</p><h2>Un consulente dedicato, dalla richiesta alla consegna.</h2><p>Primarent ha sede ad Aversa e segue richieste di noleggio a lungo termine da tutta Italia. Il nostro approccio è diretto: un interlocutore che ti aiuta a raccogliere le informazioni, seguire la valutazione e capire i passaggi successivi.</p><a class="btn btn-orange" href="contatti.html">Parla con Primarent ↗</a></div><div class="trust-cards">
-<article><span>01</span><div><h3>Un contatto diretto</h3><p>Il consulente dedicato Simone Allozzi segue il confronto e la richiesta.</p></div></article>
-<article><span>02</span><div><h3>Supporto durante il percorso</h3><p>Dalla raccolta dei documenti alla valutazione, fino all'ordine e alla consegna.</p></div></article>
-<article><span>03</span><div><h3>Richieste da tutta Italia</h3><p>Sede ad Aversa, con gestione delle richieste e consegne su territorio nazionale.</p></div></article>
+<section class="section simone-section">
+<div class="wrap simone-layout">
+<div class="simone-mark" aria-hidden="true"><span>SA</span><small>PRIMARENT</small></div>
+<div class="simone-copy"><p class="eyebrow">Il tuo consulente personale</p><h2>Piacere, sono Simone Allozzi.</h2>
+<p>Sarò il tuo consulente per il noleggio a lungo termine. Ti accompagnerò dalla scelta dell’auto alla valutazione della proposta, fino ai passaggi che portano alla consegna, con un contatto diretto e un punto di riferimento durante il percorso.</p>
+<a class="btn btn-orange" href="https://wa.me/393472486486?text=Ciao%20Simone%2C%20vorrei%20parlare%20con%20te%20del%20noleggio%20a%20lungo%20termine.">Parla con Simone su WhatsApp ↗</a>
 </div></div></section>
 <section class="section faq-section" id="faq"><div class="wrap"><div class="section-head faq-heading"><p class="eyebrow">Risposte chiare</p><h2>Le domande più frequenti sul noleggio a lungo termine.</h2><p>Servizi, personalizzazione, requisiti e passaggi: tutto quello che è utile sapere prima di iniziare.</p></div><div class="faq-list">
 <details class="faq-item"><summary>Cosa comprende il canone mensile?</summary><div><p>In base alla formula scelta, il canone comprende RCA con franchigia di 250 €, copertura furto con scoperto del 10%, copertura Kasko con franchigia di 1.000 €, manutenzione ordinaria e straordinaria e assistenza stradale 24/7 in Italia e in Europa. I servizi e le relative condizioni sono sempre indicati nella proposta e nel contratto.</p></div></details>
