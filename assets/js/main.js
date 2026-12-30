@@ -66,3 +66,43 @@
  const a=document.createElement('a');a.className='mobile-sticky-cta';a.href=document.getElementById('quiz-preventivo')?'#quiz-preventivo':'calcolatore.html#quiz-preventivo';a.setAttribute('aria-label','Inizia il preventivo gratuito');a.append('Preventivo gratuito');
  const s=document.createElement('span');s.setAttribute('aria-hidden','true');s.textContent='↗';a.appendChild(s);document.body.appendChild(a);
 })();
+
+/* Selettore IVA globale: privato mostra il lordo, Partita IVA il netto. */
+(function(){
+ const nav=document.querySelector('.nav-links');
+ if(!nav||nav.querySelector('.vat-switch'))return;
+ const control=document.createElement('div');
+ control.className='vat-switch';
+ control.setAttribute('role','group');
+ control.setAttribute('aria-label','Visualizzazione dei canoni');
+ control.innerHTML='<button type="button" data-vat-mode="private" aria-pressed="false"><strong>Privato</strong><small>IVA inclusa</small></button><button type="button" data-vat-mode="business" aria-pressed="false"><strong>Partita IVA</strong><small>IVA esclusa</small></button>';
+ nav.appendChild(control);
+ const money=n=>Number(n).toLocaleString('it-IT',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
+ const update=mode=>{
+  const selected=mode==='business'?'business':'private';
+  try{localStorage.setItem('primarent-vat-mode',selected)}catch(e){}
+  control.querySelectorAll('[data-vat-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.vatMode===selected)));
+  document.querySelectorAll('[data-vat-net]').forEach(el=>{
+   const net=Number(el.dataset.vatNet);if(!Number.isFinite(net))return;
+   const value=el.querySelector('[data-vat-value]');
+   if(value)value.textContent=money(selected==='private'?net*1.22:net);
+   const label=el.querySelector('[data-vat-label]');
+   if(label)label.textContent=selected==='private'?'IVA inclusa':'IVA esclusa';
+  });
+  document.querySelectorAll('[data-vat-whatsapp]').forEach(a=>{
+   const net=Number(a.dataset.vatNet);if(!Number.isFinite(net))return;
+   const amount=selected==='private'?net*1.22:net;
+   const parts=[a.dataset.vatCar||'Auto',money(amount)+'/mese',a.dataset.vatDuration||'60 mesi',a.dataset.vatKm||'10.000 km/anno',a.dataset.vatAdvance||'Anticipo zero',selected==='private'?'IVA inclusa':'IVA esclusa'];
+   const msg='Salve, vorrei informazioni sull’offerta: '+parts.join(' - ');
+   a.href='https://wa.me/393472486486?text='+encodeURIComponent(msg);
+  });
+  window.dispatchEvent(new CustomEvent('primarent:vat-change',{detail:{mode:selected}}));
+ };
+ control.addEventListener('click',e=>{
+  const button=e.target.closest('[data-vat-mode]');
+  if(button)update(button.dataset.vatMode);
+ });
+ let initial='private';
+ try{initial=localStorage.getItem('primarent-vat-mode')==='business'?'business':'private'}catch(e){}
+ update(initial);
+})();
