@@ -228,3 +228,7 @@
   .about-visual{min-height:370px}
   .about-visual-main{min-height:290px}
 }
+
+/* Chi siamo: rimuove la linea decorativa sotto il titolo e il punto blu */
+.about-visual-steps div{border-top:0}
+.about-visual-road i{display:none}
