@@ -219,3 +219,6 @@
 @media(prefers-reduced-motion:reduce){.quiz-progress span,.quiz-choice-content,.home-offer-card{transition:none!important}html{scroll-behavior:auto}}
 
 @media(max-width:700px){.cookie-banner{bottom:calc(76px + env(safe-area-inset-bottom))}}
+
+.hero-quiz-highlights{display:flex;flex-wrap:wrap;gap:8px;margin:17px 0 21px}
+.hero-quiz-highlights span{padding:7px 10px;border:1px solid #e6edf3;border-radius:30px;background:#f8fafc;color:#516276;font-size:.72rem;font-weight:800}
