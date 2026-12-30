@@ -41,7 +41,7 @@
 .about-visual-road i{position:absolute;left:20px;bottom:28px;width:12px;height:12px;background:#1a4466;border-radius:50%;box-shadow:0 0 0 7px #1a44661a}
 .about-visual-road b{position:absolute;right:13px;top:42px;width:7px;height:7px;background:#91a9bd;border-radius:50%}
 .about-visual-steps{position:absolute;left:32px;right:32px;bottom:30px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.about-visual-steps div{padding-top:12px;border-top:2px solid #dce5ed}
+.about-visual-steps div{padding-top:12px;border-top:0}
 .about-visual-steps small{display:block;color:#e56a18;font-size:.68rem;font-weight:900}
 .about-visual-steps strong{display:block;margin:4px 0;font-size:.96rem}
 .about-visual-steps span{display:block;color:#718197;font-size:.72rem;line-height:1.4}
@@ -229,6 +229,3 @@
   .about-visual-main{min-height:290px}
 }
 
-/* Chi siamo: rimuove la linea decorativa sotto il titolo e il punto blu */
-.about-visual-steps div{border-top:0}
-.about-visual-road i{display:none}
